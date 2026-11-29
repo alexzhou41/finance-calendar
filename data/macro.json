@@ -905,6 +905,24 @@
       "all_day": false,
       "category": "macro",
       "description": {
+        "Reference Period": "2028-01",
+        "Release": "ISM Manufacturing PMI Report",
+        "Schedule Method": "Fallback: ISM first-business-day rule"
+      },
+      "end": "2028-01-03T10:30:00-05:00",
+      "kind": "ism_manufacturing",
+      "metadata": {},
+      "scope": "macro:ism",
+      "source": "Institute for Supply Management (ISM)",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "start": "2028-01-03T10:00:00-05:00",
+      "summary": "🇺🇸 ISM 制造业 PMI",
+      "uid": "macro-US-ISM_MANUFACTURING-2028-01@finance-calendar"
+    },
+    {
+      "all_day": false,
+      "category": "macro",
+      "description": {
         "Reference Period": "2026-11",
         "Release": "ISM Services PMI Report",
         "Schedule Method": "Fallback: ISM third-business-day rule"
@@ -1152,25 +1170,6 @@
       "start": "2027-12-03T10:00:00-05:00",
       "summary": "🇺🇸 ISM 服务业 PMI",
       "uid": "macro-US-ISM_SERVICES-2027-12@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Reference Period": "2026-10-24",
-        "Reference Week Ending": "2026-10-24",
-        "Release": "Unemployment Insurance Weekly Claims Report",
-        "Schedule Method": "Normal Thursday 08:30 ET publication pattern"
-      },
-      "end": "2026-10-29T09:00:00-04:00",
-      "kind": "jobless_claims",
-      "metadata": {},
-      "scope": "macro:dol-claims",
-      "source": "U.S. Department of Labor (ETA)",
-      "source_url": "https://www.dol.gov/newsroom/releases/eta",
-      "start": "2026-10-29T08:30:00-04:00",
-      "summary": "🇺🇸 美国初请失业金人数",
-      "uid": "macro-US-JOBLESS_CLAIMS-2026-10-24@finance-calendar"
     },
     {
       "all_day": false,
@@ -1917,6 +1916,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-11-28T06:43:56+00:00",
+  "updated_at": "2026-11-29T06:04:10+00:00",
   "version": 1
 }
