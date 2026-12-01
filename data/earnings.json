@@ -109,7 +109,7 @@
       "category": "earnings",
       "description": {
         "Company": "Alphabet Inc.",
-        "EPS Estimate": "3.257",
+        "EPS Estimate": "3.253",
         "Earnings Date": "2027-02-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -214,14 +214,14 @@
       "description": {
         "Company": "NVIDIA Corporation",
         "EPS Estimate": "2.88",
-        "Earnings Date": "2026-11-17",
+        "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
-        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
         "Revenue Estimate": "1.308e+11",
         "Ticker": "NVDA"
       },
-      "end": "2026-11-18",
+      "end": "2027-02-25",
       "kind": "earnings",
       "metadata": {
         "company": "NVIDIA Corporation",
@@ -230,9 +230,9 @@
       "scope": "earnings:NVDA",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/NVDA/",
-      "start": "2026-11-17",
+      "start": "2027-02-24",
       "summary": "📊 NVDA · NVIDIA Corporation 财报 [TAS]",
-      "uid": "earnings-NVDA-2026Q4@finance-calendar"
+      "uid": "earnings-NVDA-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-11-30T06:45:07+00:00",
+  "updated_at": "2026-12-01T01:42:00+00:00",
   "version": 1
 }
