@@ -57,7 +57,7 @@
       "category": "earnings",
       "description": {
         "Company": "Amazon.com, Inc.",
-        "EPS Estimate": "2.494",
+        "EPS Estimate": "2.491",
         "Earnings Date": "2027-02-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -161,12 +161,12 @@
       "category": "earnings",
       "description": {
         "Company": "Microsoft Corporation",
-        "EPS Estimate": "4.855",
+        "EPS Estimate": "4.853",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "9.67e+10",
+        "Revenue Estimate": "9.668e+10",
         "Ticker": "MSFT"
       },
       "end": "2027-01-28",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-02T10:37:25+00:00",
+  "updated_at": "2026-12-02T20:32:26+00:00",
   "version": 1
 }
