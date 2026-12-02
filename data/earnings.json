@@ -57,7 +57,7 @@
       "category": "earnings",
       "description": {
         "Company": "Amazon.com, Inc.",
-        "EPS Estimate": "2.491",
+        "EPS Estimate": "2.494",
         "Earnings Date": "2027-02-04",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-01T01:42:00+00:00",
+  "updated_at": "2026-12-02T10:37:25+00:00",
   "version": 1
 }

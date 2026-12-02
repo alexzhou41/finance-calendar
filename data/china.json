@@ -778,24 +778,6 @@
       "all_day": true,
       "category": "china",
       "description": {
-        "Event": "历史上降准/存贷款基准利率调整在 11 月出现频次偏高，仅作提示",
-        "Reference Period": "2026-11",
-        "Schedule Method": "历史调整月份分布；降准降息不可预，请盯 7 天逆回购利率与 1 年期 IRS"
-      },
-      "end": "2026-11-02",
-      "kind": "sensitive_window",
-      "metadata": {},
-      "scope": "china:rules",
-      "source": "中国人民银行（PBC）公开规则与官网例会日程",
-      "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
-      "start": "2026-11-01",
-      "summary": "⚠️ 11 月 · 政策敏感期",
-      "uid": "china-CN-SENSITIVE-2026-11@finance-calendar"
-    },
-    {
-      "all_day": true,
-      "category": "china",
-      "description": {
         "Event": "历史上降准/存贷款基准利率调整在 12 月出现频次偏高，仅作提示",
         "Reference Period": "2026-12",
         "Schedule Method": "历史调整月份分布；降准降息不可预，请盯 7 天逆回购利率与 1 年期 IRS"
@@ -1225,6 +1207,6 @@
       "uid": "china-CN-STATISTICS-2027-12@finance-calendar"
     }
   ],
-  "updated_at": "2026-11-25T21:30:35+00:00",
+  "updated_at": "2026-12-02T10:37:25+00:00",
   "version": 1
 }
