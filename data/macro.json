@@ -653,24 +653,6 @@
       "all_day": false,
       "category": "macro",
       "description": {
-        "Reference Period": "2026-11",
-        "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
-      },
-      "end": "2026-11-02T10:30:00-05:00",
-      "kind": "ism_manufacturing",
-      "metadata": {},
-      "scope": "macro:ism",
-      "source": "Institute for Supply Management (ISM)",
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "start": "2026-11-02T10:00:00-05:00",
-      "summary": "🇺🇸 ISM 制造业 PMI",
-      "uid": "macro-US-ISM_MANUFACTURING-2026-11@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
         "Reference Period": "2026-12",
         "Release": "ISM Manufacturing PMI Report",
         "Schedule Method": "Fallback: ISM first-business-day rule"
@@ -1573,6 +1555,25 @@
       "all_day": false,
       "category": "macro",
       "description": {
+        "Reference Period": "2027-03-20",
+        "Reference Week Ending": "2027-03-20",
+        "Release": "Unemployment Insurance Weekly Claims Report",
+        "Schedule Method": "Normal Thursday 08:30 ET publication pattern"
+      },
+      "end": "2027-03-25T09:00:00-04:00",
+      "kind": "jobless_claims",
+      "metadata": {},
+      "scope": "macro:dol-claims",
+      "source": "U.S. Department of Labor (ETA)",
+      "source_url": "https://www.dol.gov/newsroom/releases/eta",
+      "start": "2027-03-25T08:30:00-04:00",
+      "summary": "🇺🇸 美国初请失业金人数",
+      "uid": "macro-US-JOBLESS_CLAIMS-2027-03-20@finance-calendar"
+    },
+    {
+      "all_day": false,
+      "category": "macro",
+      "description": {
         "Indicator": "Nonfarm Payrolls",
         "Reference Period": "2026-10",
         "Release": "Employment Situation for October 2026"
@@ -1934,6 +1935,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-01T01:42:00+00:00",
+  "updated_at": "2026-12-03T14:55:29+00:00",
   "version": 1
 }
