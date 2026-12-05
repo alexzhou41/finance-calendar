@@ -905,24 +905,6 @@
       "all_day": false,
       "category": "macro",
       "description": {
-        "Reference Period": "2026-11",
-        "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
-      },
-      "end": "2026-11-04T10:30:00-05:00",
-      "kind": "ism_services",
-      "metadata": {},
-      "scope": "macro:ism",
-      "source": "Institute for Supply Management (ISM)",
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "start": "2026-11-04T10:00:00-05:00",
-      "summary": "🇺🇸 ISM 服务业 PMI",
-      "uid": "macro-US-ISM_SERVICES-2026-11@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
         "Reference Period": "2026-12",
         "Release": "ISM Services PMI Report",
         "Schedule Method": "Fallback: ISM third-business-day rule"
@@ -1935,6 +1917,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-03T14:55:29+00:00",
+  "updated_at": "2026-12-05T06:30:22+00:00",
   "version": 1
 }
