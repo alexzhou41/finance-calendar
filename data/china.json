@@ -1205,8 +1205,26 @@
       "start": "2027-12-10T16:30:00+08:00",
       "summary": "🏦 金融统计数据新闻发布会",
       "uid": "china-CN-STATISTICS-2027-12@finance-calendar"
+    },
+    {
+      "all_day": false,
+      "category": "china",
+      "description": {
+        "Event": "中国人民银行与国家统计局联合发布月度金融数据",
+        "Reference Period": "2028-01",
+        "Schedule Method": "按该月历史发布日中位数（第 8 日）推算；遇休市顺延"
+      },
+      "end": "2028-01-10T17:00:00+08:00",
+      "kind": "statistics",
+      "metadata": {},
+      "scope": "china:rules",
+      "source": "中国人民银行（PBC）公开规则与官网例会日程",
+      "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
+      "start": "2028-01-10T16:30:00+08:00",
+      "summary": "🏦 金融统计数据新闻发布会",
+      "uid": "china-CN-STATISTICS-2028-01@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-02T10:37:25+00:00",
+  "updated_at": "2026-12-05T20:15:29+00:00",
   "version": 1
 }
