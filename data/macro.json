@@ -1538,24 +1538,6 @@
       "category": "macro",
       "description": {
         "Indicator": "Nonfarm Payrolls",
-        "Reference Period": "2026-10",
-        "Release": "Employment Situation for October 2026"
-      },
-      "end": "2026-11-06T09:00:00-05:00",
-      "kind": "nfp",
-      "metadata": {},
-      "scope": "macro:bls",
-      "source": "U.S. Bureau of Labor Statistics (BLS)",
-      "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-      "start": "2026-11-06T08:30:00-05:00",
-      "summary": "🇺🇸 美国非农就业（NFP）",
-      "uid": "macro-US-NFP-2026-10@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Indicator": "Nonfarm Payrolls",
         "Reference Period": "2026-11",
         "Release": "Employment Situation for November 2026"
       },
@@ -1866,24 +1848,6 @@
       "category": "macro",
       "description": {
         "Indicator": "Unemployment Rate",
-        "Reference Period": "2026-10",
-        "Release": "Employment Situation for October 2026"
-      },
-      "end": "2026-11-06T09:00:00-05:00",
-      "kind": "unemployment",
-      "metadata": {},
-      "scope": "macro:bls",
-      "source": "U.S. Bureau of Labor Statistics (BLS)",
-      "source_url": "https://www.bls.gov/schedule/news_release/empsit.htm",
-      "start": "2026-11-06T08:30:00-05:00",
-      "summary": "🇺🇸 美国失业率",
-      "uid": "macro-US-UNEMPLOYMENT-2026-10@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Indicator": "Unemployment Rate",
         "Reference Period": "2026-11",
         "Release": "Employment Situation for November 2026"
       },
@@ -1898,6 +1862,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-06T06:16:11+00:00",
+  "updated_at": "2026-12-07T06:45:19+00:00",
   "version": 1
 }
