@@ -5,7 +5,7 @@
       "category": "earnings",
       "description": {
         "Company": "Apple Inc.",
-        "EPS Estimate": "2.911",
+        "EPS Estimate": "2.914",
         "Earnings Date": "2027-01-28",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-08T01:44:51+00:00",
+  "updated_at": "2026-12-08T10:07:35+00:00",
   "version": 1
 }
