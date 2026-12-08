@@ -5,12 +5,12 @@
       "category": "earnings",
       "description": {
         "Company": "Apple Inc.",
-        "EPS Estimate": "2.914",
+        "EPS Estimate": "2.916",
         "Earnings Date": "2027-01-28",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.564e+11",
+        "Revenue Estimate": "1.566e+11",
         "Ticker": "AAPL"
       },
       "end": "2027-01-29",
@@ -166,7 +166,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "9.668e+10",
+        "Revenue Estimate": "9.669e+10",
         "Ticker": "MSFT"
       },
       "end": "2027-01-28",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-08T10:07:35+00:00",
+  "updated_at": "2026-12-08T23:25:45+00:00",
   "version": 1
 }
