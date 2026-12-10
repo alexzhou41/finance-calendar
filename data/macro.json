@@ -1537,6 +1537,25 @@
       "all_day": false,
       "category": "macro",
       "description": {
+        "Reference Period": "2027-03-27",
+        "Reference Week Ending": "2027-03-27",
+        "Release": "Unemployment Insurance Weekly Claims Report",
+        "Schedule Method": "Normal Thursday 08:30 ET publication pattern"
+      },
+      "end": "2027-04-01T09:00:00-04:00",
+      "kind": "jobless_claims",
+      "metadata": {},
+      "scope": "macro:dol-claims",
+      "source": "U.S. Department of Labor (ETA)",
+      "source_url": "https://www.dol.gov/newsroom/releases/eta",
+      "start": "2027-04-01T08:30:00-04:00",
+      "summary": "🇺🇸 美国初请失业金人数",
+      "uid": "macro-US-JOBLESS_CLAIMS-2027-03-27@finance-calendar"
+    },
+    {
+      "all_day": false,
+      "category": "macro",
+      "description": {
         "Indicator": "Nonfarm Payrolls",
         "Reference Period": "2026-11",
         "Release": "Employment Situation for November 2026"
@@ -1862,6 +1881,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-07T06:45:19+00:00",
+  "updated_at": "2026-12-10T02:47:28+00:00",
   "version": 1
 }
