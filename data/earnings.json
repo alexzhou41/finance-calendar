@@ -83,15 +83,15 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "3.828",
-        "Earnings Date": "2026-12-09",
+        "EPS Estimate": "4.254",
+        "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
-        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "3.489e+10",
+        "Revenue Estimate": "3.88e+10",
         "Ticker": "AVGO"
       },
-      "end": "2026-12-10",
+      "end": "2027-03-04",
       "kind": "earnings",
       "metadata": {
         "company": "Broadcom Inc.",
@@ -100,9 +100,9 @@
       "scope": "earnings:AVGO",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/AVGO/",
-      "start": "2026-12-09",
+      "start": "2027-03-03",
       "summary": "📊 AVGO · Broadcom Inc. 财报 [TAS]",
-      "uid": "earnings-AVGO-2026Q4@finance-calendar"
+      "uid": "earnings-AVGO-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-08T23:25:45+00:00",
+  "updated_at": "2026-12-10T13:27:50+00:00",
   "version": 1
 }

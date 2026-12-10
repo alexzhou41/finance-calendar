@@ -339,22 +339,6 @@ TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:📊 AVGO · Broadcom Inc. 财报 [TAS]
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261208T232545Z
-UID:earnings-AVGO-2026Q4@finance-calendar
-CATEGORIES:EARNINGS,EARNINGS
-DESCRIPTION:股票代码: AVGO\n公司: 博通\n财报日期: 2026-12-09\n
- 财报时段: 时间待定（TAS）\n财务季度: 2026年第4季度\n财
- 务季度来源: 采用自然季度备用值；雅虎财经未提供财务
- 期间\n每股收益预期: 3.828\n营收预期: 3.489e+10\n来源: 雅虎
- 财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /AVGO/\n最后更新: 2026-12-08T23:25:45+00:00
-TRANSP:TRANSPARENT
-URL:https://finance.yahoo.com/quote/AVGO/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20261209T190000Z
 DTEND:20261209T200000Z
@@ -474,7 +458,7 @@ BEGIN:VEVENT
 SUMMARY:📊 MU · Micron Technology\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-MU-2026Q4@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: MU\n公司: 美光科技\n财报日期: 2026-12-
@@ -482,7 +466,7 @@ DESCRIPTION:股票代码: MU\n公司: 美光科技\n财报日期: 2026-12-
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 38.26\n营收预期: 6.192e+10\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/MU/\n最后更新: 2026-12-08T23:25:45+00:00
+ ote/MU/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/MU/
 END:VEVENT
@@ -789,7 +773,7 @@ BEGIN:VEVENT
 SUMMARY:📊 TSM · Taiwan Semiconductor Manufactur 财报 [TAS]
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-TSM-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: TSM\n公司: 台积电\n财报日期: 2027-01-14
@@ -797,7 +781,7 @@ DESCRIPTION:股票代码: TSM\n公司: 台积电\n财报日期: 2027-01-14
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 5.164\n营收预期: 1.708e+12\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/TSM/\n最后更新: 2026-12-08T23:25:45+00:00
+ ote/TSM/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/TSM/
 END:VEVENT
@@ -911,7 +895,7 @@ BEGIN:VEVENT
 SUMMARY:📊 META · Meta Platforms\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-META-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: META\n公司: 脸书母公司\n财报日期: 202
@@ -919,7 +903,7 @@ DESCRIPTION:股票代码: META\n公司: 脸书母公司\n财报日期: 202
  度\n财务季度来源: 采用自然季度备用值；雅虎财经未提
  供财务期间\n每股收益预期: 8.719\n营收预期: 7.518e+10\n来
  源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.yaho
- o.com/quote/META/\n最后更新: 2026-12-08T23:25:45+00:00
+ o.com/quote/META/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/META/
 END:VEVENT
@@ -927,7 +911,7 @@ BEGIN:VEVENT
 SUMMARY:📊 MSFT · Microsoft Corporation 财报 [TAS]
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-MSFT-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: MSFT\n公司: 微软\n财报日期: 2027-01-27\n
@@ -935,7 +919,7 @@ DESCRIPTION:股票代码: MSFT\n公司: 微软\n财报日期: 2027-01-27\n
  务季度来源: 采用自然季度备用值；雅虎财经未提供财务
  期间\n每股收益预期: 4.853\n营收预期: 9.669e+10\n来源: 雅虎
  财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /MSFT/\n最后更新: 2026-12-08T23:25:45+00:00
+ /MSFT/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/MSFT/
 END:VEVENT
@@ -957,7 +941,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AAPL · Apple Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-AAPL-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AAPL\n公司: 苹果\n财报日期: 2027-01-28\n
@@ -965,7 +949,7 @@ DESCRIPTION:股票代码: AAPL\n公司: 苹果\n财报日期: 2027-01-28\n
  务季度来源: 采用自然季度备用值；雅虎财经未提供财务
  期间\n每股收益预期: 2.916\n营收预期: 1.566e+11\n来源: 雅虎
  财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /AAPL/\n最后更新: 2026-12-08T23:25:45+00:00
+ /AAPL/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AAPL/
 END:VEVENT
@@ -1004,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AMD · Advanced Micro Devices\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-AMD-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AMD\n公司: 超威半导体\n财报日期: 2027
@@ -1012,7 +996,7 @@ DESCRIPTION:股票代码: AMD\n公司: 超威半导体\n财报日期: 2027
  度\n财务季度来源: 采用自然季度备用值；雅虎财经未提
  供财务期间\n每股收益预期: 2.931\n营收预期: 1.706e+10\n来
  源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.yaho
- o.com/quote/AMD/\n最后更新: 2026-12-08T23:25:45+00:00
+ o.com/quote/AMD/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AMD/
 END:VEVENT
@@ -1020,7 +1004,7 @@ BEGIN:VEVENT
 SUMMARY:📊 GOOGL · Alphabet Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-GOOGL-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: GOOGL\n公司: 谷歌母公司\n财报日期: 20
@@ -1028,7 +1012,7 @@ DESCRIPTION:股票代码: GOOGL\n公司: 谷歌母公司\n财报日期: 20
  季度\n财务季度来源: 采用自然季度备用值；雅虎财经未
  提供财务期间\n每股收益预期: 3.253\n营收预期: 1.423e+11\n
  来源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.y
- ahoo.com/quote/GOOGL/\n最后更新: 2026-12-08T23:25:45+00:00
+ ahoo.com/quote/GOOGL/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/GOOGL/
 END:VEVENT
@@ -1052,7 +1036,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AMZN · Amazon.com\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-AMZN-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AMZN\n公司: 亚马逊\n财报日期: 2027-02-0
@@ -1060,7 +1044,7 @@ DESCRIPTION:股票代码: AMZN\n公司: 亚马逊\n财报日期: 2027-02-0
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 2.491\n营收预期: 2.45e+11\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/AMZN/\n最后更新: 2026-12-08T23:25:45+00:00
+ ote/AMZN/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AMZN/
 END:VEVENT
@@ -1205,7 +1189,7 @@ BEGIN:VEVENT
 SUMMARY:📊 NVDA · NVIDIA Corporation 财报 [TAS]
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261208T232545Z
+DTSTAMP:20261210T132750Z
 UID:earnings-NVDA-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: NVDA\n公司: 英伟达\n财报日期: 2027-02-2
@@ -1213,7 +1197,7 @@ DESCRIPTION:股票代码: NVDA\n公司: 英伟达\n财报日期: 2027-02-2
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 2.87\n营收预期: 1.303e+11\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/NVDA/\n最后更新: 2026-12-08T23:25:45+00:00
+ ote/NVDA/\n最后更新: 2026-12-10T13:27:50+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/NVDA/
 END:VEVENT
@@ -1281,6 +1265,22 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  -10T02:47:28+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📊 AVGO · Broadcom Inc. 财报 [TAS]
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DTSTAMP:20261210T132750Z
+UID:earnings-AVGO-2027Q1@finance-calendar
+CATEGORIES:EARNINGS,EARNINGS
+DESCRIPTION:股票代码: AVGO\n公司: 博通\n财报日期: 2027-03-03\n
+ 财报时段: 时间待定（TAS）\n财务季度: 2027年第1季度\n财
+ 务季度来源: 采用自然季度备用值；雅虎财经未提供财务
+ 期间\n每股收益预期: 4.254\n营收预期: 3.88e+10\n来源: 雅虎
+ 财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
+ /AVGO/\n最后更新: 2026-12-10T13:27:50+00:00
+TRANSP:TRANSPARENT
+URL:https://finance.yahoo.com/quote/AVGO/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
