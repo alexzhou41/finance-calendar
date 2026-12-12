@@ -83,7 +83,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.258",
+        "EPS Estimate": "4.261",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -187,7 +187,7 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.28",
+        "EPS Estimate": "38.29",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-11T05:42:07+00:00",
+  "updated_at": "2026-12-12T05:41:11+00:00",
   "version": 1
 }
