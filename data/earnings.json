@@ -83,7 +83,7 @@
       "category": "earnings",
       "description": {
         "Company": "Broadcom Inc.",
-        "EPS Estimate": "4.261",
+        "EPS Estimate": "3.828",
         "Earnings Date": "2027-03-03",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-12T05:41:11+00:00",
+  "updated_at": "2026-12-12T13:57:48+00:00",
   "version": 1
 }
