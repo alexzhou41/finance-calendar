@@ -274,6 +274,24 @@
       "all_day": true,
       "category": "market",
       "description": {
+        "Holiday": "Dr. Martin Luther King Jr. Day",
+        "Market": "NYSE equities",
+        "Status": "Full Market Holiday"
+      },
+      "end": "2028-01-18",
+      "kind": "holiday",
+      "metadata": {},
+      "scope": "market:nyse",
+      "source": "NYSE schedule via pandas-market-calendars",
+      "source_url": "https://www.nyse.com/markets/hours-calendars",
+      "start": "2028-01-17",
+      "summary": "🏛️ 美股休市 · 马丁·路德·金纪念日 / Dr. Martin Luther King Jr. Day",
+      "uid": "market-US-HOLIDAY-2028-01-17@finance-calendar"
+    },
+    {
+      "all_day": true,
+      "category": "market",
+      "description": {
         "Event": "Quarterly derivatives expiration concentration",
         "Rule": "Third Friday of March, June, September and December"
       },
@@ -356,6 +374,6 @@
       "uid": "market-US-QUADRUPLE-WITCHING-2027-12@finance-calendar"
     }
   ],
-  "updated_at": "2026-11-19T20:23:35+00:00",
+  "updated_at": "2026-12-13T12:03:20+00:00",
   "version": 1
 }
