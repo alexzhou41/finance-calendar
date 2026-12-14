@@ -41,24 +41,6 @@
       "category": "macro",
       "description": {
         "Indicator": "Core Producer Price Index",
-        "Reference Period": "2026-10",
-        "Release": "Producer Price Index for October 2026"
-      },
-      "end": "2026-11-13T09:00:00-05:00",
-      "kind": "core_ppi",
-      "metadata": {},
-      "scope": "macro:bls",
-      "source": "U.S. Bureau of Labor Statistics (BLS)",
-      "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-      "start": "2026-11-13T08:30:00-05:00",
-      "summary": "🇺🇸 美国核心 PPI",
-      "uid": "macro-US-CORE_PPI-2026-10@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Indicator": "Core Producer Price Index",
         "Reference Period": "2026-11",
         "Release": "Producer Price Index for November 2026"
       },
@@ -1538,24 +1520,6 @@
       "category": "macro",
       "description": {
         "Indicator": "Producer Price Index",
-        "Reference Period": "2026-10",
-        "Release": "Producer Price Index for October 2026"
-      },
-      "end": "2026-11-13T09:00:00-05:00",
-      "kind": "ppi",
-      "metadata": {},
-      "scope": "macro:bls",
-      "source": "U.S. Bureau of Labor Statistics (BLS)",
-      "source_url": "https://www.bls.gov/schedule/news_release/ppi.htm",
-      "start": "2026-11-13T08:30:00-05:00",
-      "summary": "🇺🇸 美国 PPI",
-      "uid": "macro-US-PPI-2026-10@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Indicator": "Producer Price Index",
         "Reference Period": "2026-11",
         "Release": "Producer Price Index for November 2026"
       },
@@ -1826,6 +1790,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-13T04:13:14+00:00",
+  "updated_at": "2026-12-14T03:38:47+00:00",
   "version": 1
 }
