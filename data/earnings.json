@@ -187,12 +187,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "38.32",
+        "EPS Estimate": "38.36",
         "Earnings Date": "2026-12-17",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2026Q4",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.199e+10",
+        "Revenue Estimate": "6.207e+10",
         "Ticker": "MU"
       },
       "end": "2026-12-18",
@@ -213,7 +213,7 @@
       "category": "earnings",
       "description": {
         "Company": "NVIDIA Corporation",
-        "EPS Estimate": "2.87",
+        "EPS Estimate": "2.867",
         "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-13T04:13:14+00:00",
+  "updated_at": "2026-12-14T12:54:19+00:00",
   "version": 1
 }
