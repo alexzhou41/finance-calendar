@@ -140,7 +140,7 @@
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "7.518e+10",
+        "Revenue Estimate": "7.517e+10",
         "Ticker": "META"
       },
       "end": "2027-01-28",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-15T18:44:41+00:00",
+  "updated_at": "2026-12-17T04:57:14+00:00",
   "version": 1
 }

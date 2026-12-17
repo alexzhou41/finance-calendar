@@ -11,34 +11,34 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20261117T133000Z
 DTEND:20261117T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2026-10@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2026年十月\n
  数据所属期: 2026-10\n本地时间（Asia/Shanghai）: 2026-11-17 21:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20261118T190000Z
 DTEND:20261118T193000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2026-07@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2026-07\n会
  议结束日期: 2026-10-28\n日期确定方式: 官方发布日期\n本
  地时间（Asia/Shanghai）: 2026-11-19 03:00 CST\n来源: 美国联邦
  储备委员会\n来源链接: https://www.federalreserve.gov/monetarypoli
- cy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ cy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261119T133000Z
 DTEND:20261119T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-11-14@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -46,7 +46,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-11-19 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -104,7 +104,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261125T133000Z
 DTEND:20261125T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-11-21@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -112,7 +112,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  四发布；遇联邦假日提前一天\n本地时间（Asia/Shanghai）: 
  2026-11-25 21:30 CST\n来源: 美国劳工部就业与培训管理局（ET
  A）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -182,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20261201T150000Z
 DTEND:20261201T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2026-12@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2026-
@@ -190,7 +190,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2026-
  地时间（Asia/Shanghai）: 2026-12-01 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -198,7 +198,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261203T133000Z
 DTEND:20261203T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-11-28@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -206,14 +206,14 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-12-03 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20261203T150000Z
 DTEND:20261203T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2026-12@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2026-
@@ -221,7 +221,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2026-
  地时间（Asia/Shanghai）: 2026-12-03 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -229,41 +229,41 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国非农就业（NFP）
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-NFP-2026-11@finance-calendar
 CATEGORIES:MACRO,NFP
 DESCRIPTION:指标: 非农就业人数\n发布项目: 就业形势报告
  ，2026年十一月\n数据所属期: 2026-11\n本地时间（Asia/Shangha
  i）: 2026-12-04 21:30 CST\n来源: 美国劳工统计局（BLS）\n来源
  链接: https://www.bls.gov/schedule/news_release/empsit.htm\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国失业率
 DTSTART:20261204T133000Z
 DTEND:20261204T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-UNEMPLOYMENT-2026-11@finance-calendar
 CATEGORIES:MACRO,UNEMPLOYMENT
 DESCRIPTION:指标: 失业率\n发布项目: 就业形势报告，2026年
  十一月\n数据所属期: 2026-11\n本地时间（Asia/Shanghai）: 2026
  -12-04 21:30 CST\n来源: 美国劳工统计局（BLS）\n来源链接: ht
  tps://www.bls.gov/schedule/news_release/empsit.htm\n最后更新: 2026-12-
- 14T03:38:47+00:00
+ 17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/empsit.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2026-08@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2026-
  12-08 至 2026-12-09\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -271,49 +271,49 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20261209T190000Z
 DTEND:20261209T200000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2026-08@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  6-08\n会议结束日期: 2026-12-09\n本地时间（Asia/Shanghai）: 202
  6-12-10 03:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国核心 CPI
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-CORE_CPI-2026-11@finance-calendar
 CATEGORIES:MACRO,CORE_CPI
 DESCRIPTION:指标: 核心消费者价格指数\n发布项目: 消费者
  价格指数，2026年十一月\n数据所属期: 2026-11\n本地时间（
  Asia/Shanghai）: 2026-12-10 21:30 CST\n来源: 美国劳工统计局（BL
  S）\n来源链接: https://www.bls.gov/schedule/news_release/cpi.htm\n最
- 后更新: 2026-12-14T03:38:47+00:00
+ 后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国 CPI
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-CPI-2026-11@finance-calendar
 CATEGORIES:MACRO,CPI
 DESCRIPTION:指标: 消费者价格指数\n发布项目: 消费者价格
  指数，2026年十一月\n数据所属期: 2026-11\n本地时间（Asia/S
  hanghai）: 2026-12-10 21:30 CST\n来源: 美国劳工统计局（BLS）\n
  来源链接: https://www.bls.gov/schedule/news_release/cpi.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/cpi.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261210T133000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-12-05@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -321,7 +321,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-12-10 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -345,41 +345,41 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国核心 PPI
 DTSTART:20261215T133000Z
 DTEND:20261215T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-CORE_PPI-2026-11@finance-calendar
 CATEGORIES:MACRO,CORE_PPI
 DESCRIPTION:指标: 核心生产者价格指数\n发布项目: 生产者
  价格指数，2026年十一月\n数据所属期: 2026-11\n本地时间（
  Asia/Shanghai）: 2026-12-15 21:30 CST\n来源: 美国劳工统计局（BL
  S）\n来源链接: https://www.bls.gov/schedule/news_release/ppi.htm\n最
- 后更新: 2026-12-14T03:38:47+00:00
+ 后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/ppi.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国 PPI
 DTSTART:20261215T133000Z
 DTEND:20261215T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-PPI-2026-11@finance-calendar
 CATEGORIES:MACRO,PPI
 DESCRIPTION:指标: 生产者价格指数\n发布项目: 生产者价格
  指数，2026年十一月\n数据所属期: 2026-11\n本地时间（Asia/S
  hanghai）: 2026-12-15 21:30 CST\n来源: 美国劳工统计局（BLS）\n
  来源链接: https://www.bls.gov/schedule/news_release/ppi.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 URL:https://www.bls.gov/schedule/news_release/ppi.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20261216T133000Z
 DTEND:20261216T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2026-11@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2026年十一
  月\n数据所属期: 2026-11\n本地时间（Asia/Shanghai）: 2026-12-16
   21:30 CST\n来源: 美国人口普查局\n来源链接: https://www.censu
- s.gov/retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:0
+ s.gov/retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:0
  0
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
@@ -387,7 +387,7 @@ BEGIN:VEVENT
 SUMMARY:📊 MU · Micron Technology\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-MU-2026Q4@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: MU\n公司: 美光科技\n财报日期: 2026-12-
@@ -395,7 +395,7 @@ DESCRIPTION:股票代码: MU\n公司: 美光科技\n财报日期: 2026-12-
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 38.44\n营收预期: 6.216e+10\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/MU/\n最后更新: 2026-12-15T18:44:41+00:00
+ ote/MU/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/MU/
 END:VEVENT
@@ -403,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261217T133000Z
 DTEND:20261217T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-12-12@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -411,7 +411,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-12-17 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -450,21 +450,21 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国核心 PCE
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-CORE_PCE-2026-11@finance-calendar
 CATEGORIES:MACRO,CORE_PCE
 DESCRIPTION:指标: 核心 PCE 物价指数\n发布项目: 个人收入与
  支出，2026年十一月\n数据所属期: 2026-11\n本地时间（Asia/S
  hanghai）: 2026-12-23 21:30 CST\n来源: 美国经济分析局（BEA）\n
- 来源链接: https://www.bea.gov/news/schedule\n最后更新: 2026-12-14T
- 03:38:47+00:00
+ 来源链接: https://www.bea.gov/news/schedule\n最后更新: 2026-12-17T
+ 04:57:14+00:00
 URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国 GDP · Third Estimate
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-GDP-2026-Q3-third-estimate@finance-calendar
 CATEGORIES:MACRO,GDP
 DESCRIPTION:发布项目: 国内生产总值（GDP）终值，行业数据
@@ -472,28 +472,28 @@ DESCRIPTION:发布项目: 国内生产总值（GDP）终值，行业数据
  \n估值阶段: 终值\n数据所属期: 2026-Q3-third-estimate\n本地时
  间（Asia/Shanghai）: 2026-12-23 21:30 CST\n来源: 美国经济分析
  局（BEA）\n来源链接: https://www.bea.gov/news/schedule\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国 PCE
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-PCE-2026-11@finance-calendar
 CATEGORIES:MACRO,PCE
 DESCRIPTION:指标: PCE 物价指数\n发布项目: 个人收入与支出
  ，2026年十一月\n数据所属期: 2026-11\n本地时间（Asia/Shangha
  i）: 2026-12-23 21:30 CST\n来源: 美国经济分析局（BEA）\n来源
- 链接: https://www.bea.gov/news/schedule\n最后更新: 2026-12-14T03:38:
- 47+00:00
+ 链接: https://www.bea.gov/news/schedule\n最后更新: 2026-12-17T04:57:
+ 14+00:00
 URL:https://www.bea.gov/news/schedule
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261224T133000Z
 DTEND:20261224T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-12-19@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -501,7 +501,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-12-24 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -595,21 +595,21 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2026-08@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2026-08\n会
  议结束日期: 2026-12-09\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2026-12-31 03:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20261231T133000Z
 DTEND:20261231T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2026-12-26@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -617,7 +617,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  26-12-31 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -638,7 +638,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270104T150000Z
 DTEND:20270104T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-01@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -646,7 +646,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-01-04 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -654,7 +654,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270106T150000Z
 DTEND:20270106T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-01@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -662,7 +662,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-01-06 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -670,7 +670,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270107T133000Z
 DTEND:20270107T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-01-02@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -678,7 +678,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-01-07 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -702,7 +702,7 @@ BEGIN:VEVENT
 SUMMARY:📊 TSM · Taiwan Semiconductor Manufactur 财报 [TAS]
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-TSM-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: TSM\n公司: 台积电\n财报日期: 2027-01-14
@@ -710,7 +710,7 @@ DESCRIPTION:股票代码: TSM\n公司: 台积电\n财报日期: 2027-01-14
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 5.164\n营收预期: 1.712e+12\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/TSM/\n最后更新: 2026-12-15T18:44:41+00:00
+ ote/TSM/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/TSM/
 END:VEVENT
@@ -718,7 +718,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270114T133000Z
 DTEND:20270114T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-01-09@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -726,20 +726,20 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-01-14 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270115T133000Z
 DTEND:20270115T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2026-12@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2026年十二
  月\n数据所属期: 2026-12\n本地时间（Asia/Shanghai）: 2027-01-15
   21:30 CST\n来源: 美国人口普查局\n来源链接: https://www.censu
- s.gov/retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:0
+ s.gov/retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:0
  0
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
@@ -779,7 +779,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270121T133000Z
 DTEND:20270121T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-01-16@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -787,7 +787,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-01-21 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -810,13 +810,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-01@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  01-26 至 2027-01-27\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -824,15 +824,15 @@ BEGIN:VEVENT
 SUMMARY:📊 META · Meta Platforms\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-META-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: META\n公司: 脸书母公司\n财报日期: 202
  7-01-27\n财报时段: 时间待定（TAS）\n财务季度: 2027年第1季
  度\n财务季度来源: 采用自然季度备用值；雅虎财经未提
- 供财务期间\n每股收益预期: 8.719\n营收预期: 7.518e+10\n来
+ 供财务期间\n每股收益预期: 8.719\n营收预期: 7.517e+10\n来
  源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.yaho
- o.com/quote/META/\n最后更新: 2026-12-15T18:44:41+00:00
+ o.com/quote/META/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/META/
 END:VEVENT
@@ -840,7 +840,7 @@ BEGIN:VEVENT
 SUMMARY:📊 MSFT · Microsoft Corporation 财报 [TAS]
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-MSFT-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: MSFT\n公司: 微软\n财报日期: 2027-01-27\n
@@ -848,7 +848,7 @@ DESCRIPTION:股票代码: MSFT\n公司: 微软\n财报日期: 2027-01-27\n
  务季度来源: 采用自然季度备用值；雅虎财经未提供财务
  期间\n每股收益预期: 4.853\n营收预期: 9.669e+10\n来源: 雅虎
  财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /MSFT/\n最后更新: 2026-12-15T18:44:41+00:00
+ /MSFT/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/MSFT/
 END:VEVENT
@@ -856,21 +856,21 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270127T190000Z
 DTEND:20270127T200000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-01@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-01\n会议结束日期: 2027-01-27\n本地时间（Asia/Shanghai）: 202
  7-01-28 03:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📊 AAPL · Apple Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-AAPL-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AAPL\n公司: 苹果\n财报日期: 2027-01-28\n
@@ -878,7 +878,7 @@ DESCRIPTION:股票代码: AAPL\n公司: 苹果\n财报日期: 2027-01-28\n
  务季度来源: 采用自然季度备用值；雅虎财经未提供财务
  期间\n每股收益预期: 2.916\n营收预期: 1.566e+11\n来源: 雅虎
  财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /AAPL/\n最后更新: 2026-12-15T18:44:41+00:00
+ /AAPL/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AAPL/
 END:VEVENT
@@ -886,7 +886,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-01-23@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -894,14 +894,14 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-01-28 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270201T150000Z
 DTEND:20270201T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-02@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -909,7 +909,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-02-01 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -917,7 +917,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AMD · Advanced Micro Devices\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-AMD-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AMD\n公司: 超威半导体\n财报日期: 2027
@@ -925,7 +925,7 @@ DESCRIPTION:股票代码: AMD\n公司: 超威半导体\n财报日期: 2027
  度\n财务季度来源: 采用自然季度备用值；雅虎财经未提
  供财务期间\n每股收益预期: 2.932\n营收预期: 1.706e+10\n来
  源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.yaho
- o.com/quote/AMD/\n最后更新: 2026-12-15T18:44:41+00:00
+ o.com/quote/AMD/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AMD/
 END:VEVENT
@@ -933,7 +933,7 @@ BEGIN:VEVENT
 SUMMARY:📊 GOOGL · Alphabet Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-GOOGL-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: GOOGL\n公司: 谷歌母公司\n财报日期: 20
@@ -941,7 +941,7 @@ DESCRIPTION:股票代码: GOOGL\n公司: 谷歌母公司\n财报日期: 20
  季度\n财务季度来源: 采用自然季度备用值；雅虎财经未
  提供财务期间\n每股收益预期: 3.249\n营收预期: 1.423e+11\n
  来源: 雅虎财经（通过 yfinance）\n来源链接: https://finance.y
- ahoo.com/quote/GOOGL/\n最后更新: 2026-12-15T18:44:41+00:00
+ ahoo.com/quote/GOOGL/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/GOOGL/
 END:VEVENT
@@ -949,7 +949,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270203T150000Z
 DTEND:20270203T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-02@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -957,7 +957,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-02-03 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -965,7 +965,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AMZN · Amazon.com\, Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-AMZN-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AMZN\n公司: 亚马逊\n财报日期: 2027-02-0
@@ -973,7 +973,7 @@ DESCRIPTION:股票代码: AMZN\n公司: 亚马逊\n财报日期: 2027-02-0
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 2.491\n营收预期: 2.45e+11\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/AMZN/\n最后更新: 2026-12-15T18:44:41+00:00
+ ote/AMZN/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AMZN/
 END:VEVENT
@@ -981,7 +981,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270204T133000Z
 DTEND:20270204T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-01-30@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -989,14 +989,14 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-02-04 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270211T133000Z
 DTEND:20270211T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-02-06@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1004,7 +1004,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-02-11 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -1025,34 +1025,34 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270217T133000Z
 DTEND:20270217T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-01@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年一月\n
  数据所属期: 2027-01\n本地时间（Asia/Shanghai）: 2027-02-17 21:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20270217T190000Z
 DTEND:20270217T193000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-01@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-01\n会
  议结束日期: 2027-01-27\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-02-18 03:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270218T133000Z
 DTEND:20270218T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-02-13@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1060,7 +1060,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-02-18 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -1118,7 +1118,7 @@ BEGIN:VEVENT
 SUMMARY:📊 NVDA · NVIDIA Corporation 财报 [TAS]
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-NVDA-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: NVDA\n公司: 英伟达\n财报日期: 2027-02-2
@@ -1126,7 +1126,7 @@ DESCRIPTION:股票代码: NVDA\n公司: 英伟达\n财报日期: 2027-02-2
  财务季度来源: 采用自然季度备用值；雅虎财经未提供财
  务期间\n每股收益预期: 2.867\n营收预期: 1.303e+11\n来源: 雅
  虎财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/qu
- ote/NVDA/\n最后更新: 2026-12-15T18:44:41+00:00
+ ote/NVDA/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/NVDA/
 END:VEVENT
@@ -1134,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270225T133000Z
 DTEND:20270225T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-02-20@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1142,7 +1142,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-02-25 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -1183,7 +1183,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270301T150000Z
 DTEND:20270301T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-03@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -1191,7 +1191,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-03-01 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1199,7 +1199,7 @@ BEGIN:VEVENT
 SUMMARY:📊 AVGO · Broadcom Inc. 财报 [TAS]
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261215T184441Z
+DTSTAMP:20261217T045714Z
 UID:earnings-AVGO-2027Q1@finance-calendar
 CATEGORIES:EARNINGS,EARNINGS
 DESCRIPTION:股票代码: AVGO\n公司: 博通\n财报日期: 2027-03-03\n
@@ -1207,7 +1207,7 @@ DESCRIPTION:股票代码: AVGO\n公司: 博通\n财报日期: 2027-03-03\n
  务季度来源: 采用自然季度备用值；雅虎财经未提供财务
  期间\n每股收益预期: 3.828\n营收预期: 3.88e+10\n来源: 雅虎
  财经（通过 yfinance）\n来源链接: https://finance.yahoo.com/quote
- /AVGO/\n最后更新: 2026-12-15T18:44:41+00:00
+ /AVGO/\n最后更新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://finance.yahoo.com/quote/AVGO/
 END:VEVENT
@@ -1215,7 +1215,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270303T150000Z
 DTEND:20270303T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-03@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -1223,7 +1223,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-03-03 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1231,7 +1231,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270304T133000Z
 DTEND:20270304T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-02-27@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1239,14 +1239,14 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-03-04 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270311T133000Z
 DTEND:20270311T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-03-06@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1254,20 +1254,20 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-03-11 21:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-02@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  03-16 至 2027-03-17\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -1275,27 +1275,27 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270316T123000Z
 DTEND:20270316T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-02@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年二月\n
  数据所属期: 2027-02\n本地时间（Asia/Shanghai）: 2027-03-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270317T180000Z
 DTEND:20270317T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-02@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-02\n会议结束日期: 2027-03-17\n本地时间（Asia/Shanghai）: 202
  7-03-18 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -1319,7 +1319,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270318T123000Z
 DTEND:20270318T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-03-13@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1327,7 +1327,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-03-18 20:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -1366,7 +1366,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270325T123000Z
 DTEND:20270325T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-03-20@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1374,7 +1374,7 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-03-25 20:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
@@ -1471,7 +1471,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国初请失业金人数
 DTSTART:20270401T123000Z
 DTEND:20270401T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-JOBLESS_CLAIMS-2027-03-27@finance-calendar
 CATEGORIES:MACRO,JOBLESS_CLAIMS
 DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
@@ -1479,14 +1479,14 @@ DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
  周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
  27-04-01 20:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
  ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
- : 2026-12-14T03:38:47+00:00
+ : 2026-12-17T04:57:14+00:00
 URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270401T140000Z
 DTEND:20270401T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-04@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -1494,7 +1494,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-04-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1502,7 +1502,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270405T140000Z
 DTEND:20270405T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-04@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -1510,7 +1510,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-04-05 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1518,27 +1518,42 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20270407T180000Z
 DTEND:20270407T183000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-02@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-02\n会
  议结束日期: 2027-03-17\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-04-08 02:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🇺🇸 美国初请失业金人数
+DTSTART:20270408T123000Z
+DTEND:20270408T130000Z
+DTSTAMP:20261217T045714Z
+UID:macro-US-JOBLESS_CLAIMS-2027-04-03@finance-calendar
+CATEGORIES:MACRO,JOBLESS_CLAIMS
+DESCRIPTION:发布项目: 失业保险每周申领报告\n数据所属期:
+  2027-04-03\n统计周截止日: 2027-04-03\n日期确定方式: 通常于
+ 周四美国东部时间 08:30 发布\n本地时间（Asia/Shanghai）: 20
+ 27-04-08 20:30 CST\n来源: 美国劳工部就业与培训管理局（ETA
+ ）\n来源链接: https://www.dol.gov/newsroom/releases/eta\n最后更新
+ : 2026-12-17T04:57:14+00:00
+URL:https://www.dol.gov/newsroom/releases/eta
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270416T123000Z
 DTEND:20270416T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-03@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年三月\n
  数据所属期: 2027-03\n本地时间（Asia/Shanghai）: 2027-04-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
@@ -1595,13 +1610,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270429
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-03@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  04-27 至 2027-04-28\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -1609,14 +1624,14 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270428T180000Z
 DTEND:20270428T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-03@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-03\n会议结束日期: 2027-04-28\n本地时间（Asia/Shanghai）: 202
  7-04-29 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -1641,7 +1656,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270503T140000Z
 DTEND:20270503T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-05@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -1649,7 +1664,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-05-03 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1657,7 +1672,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270505T140000Z
 DTEND:20270505T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-05@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -1665,7 +1680,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-05-05 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1690,27 +1705,27 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270514T123000Z
 DTEND:20270514T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-04@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年四月\n
  数据所属期: 2027-04\n本地时间（Asia/Shanghai）: 2027-05-14 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20270519T180000Z
 DTEND:20270519T183000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-03@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-03\n会
  议结束日期: 2027-04-28\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-05-20 02:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -1799,7 +1814,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270601T140000Z
 DTEND:20270601T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-06@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -1807,7 +1822,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-06-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1815,7 +1830,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270603T140000Z
 DTEND:20270603T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-06@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -1823,7 +1838,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-06-03 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1831,13 +1846,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270610
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-04@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  06-08 至 2027-06-09\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -1845,14 +1860,14 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270609T180000Z
 DTEND:20270609T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-04@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-04\n会议结束日期: 2027-06-09\n本地时间（Asia/Shanghai）: 202
  7-06-10 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -1876,13 +1891,13 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270616T123000Z
 DTEND:20270616T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-05@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年五月\n
  数据所属期: 2027-05\n本地时间（Asia/Shanghai）: 2027-06-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
@@ -1993,14 +2008,14 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20270630T180000Z
 DTEND:20270630T183000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-04@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-04\n会
  议结束日期: 2027-06-09\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-07-01 02:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2025,7 +2040,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270701T140000Z
 DTEND:20270701T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-07@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2033,7 +2048,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-07-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2055,7 +2070,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270706T140000Z
 DTEND:20270706T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-07@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2063,7 +2078,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-07-06 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2088,13 +2103,13 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270716T123000Z
 DTEND:20270716T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-06@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年六月\n
  数据所属期: 2027-06\n本地时间（Asia/Shanghai）: 2027-07-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
@@ -2134,13 +2149,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270729
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-05@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  07-27 至 2027-07-28\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -2148,21 +2163,21 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270728T180000Z
 DTEND:20270728T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-05@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-05\n会议结束日期: 2027-07-28\n本地时间（Asia/Shanghai）: 202
  7-07-29 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270802T140000Z
 DTEND:20270802T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-08@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2170,7 +2185,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-08-02 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2178,7 +2193,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270804T140000Z
 DTEND:20270804T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-08@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2186,7 +2201,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-08-04 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2194,27 +2209,27 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270816T123000Z
 DTEND:20270816T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-07@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年七月\n
  数据所属期: 2027-07\n本地时间（Asia/Shanghai）: 2027-08-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20270818T180000Z
 DTEND:20270818T183000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-05@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-05\n会
  议结束日期: 2027-07-28\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-08-19 02:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2306,7 +2321,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20270901T140000Z
 DTEND:20270901T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-09@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2314,7 +2329,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-09-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2322,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20270903T140000Z
 DTEND:20270903T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-09@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2330,7 +2345,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-09-03 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2352,13 +2367,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-06@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  09-14 至 2027-09-15\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -2383,27 +2398,27 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20270915T180000Z
 DTEND:20270915T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-06@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-06\n会议结束日期: 2027-09-15\n本地时间（Asia/Shanghai）: 202
  7-09-16 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20270916T123000Z
 DTEND:20270916T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-08@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年八月\n
  数据所属期: 2027-08\n本地时间（Asia/Shanghai）: 2027-09-16 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
@@ -2518,7 +2533,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20271001T140000Z
 DTEND:20271001T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-10@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2526,7 +2541,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-10-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2534,7 +2549,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20271005T140000Z
 DTEND:20271005T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-10@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2542,7 +2557,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-10-05 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2550,27 +2565,27 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20271006T180000Z
 DTEND:20271006T183000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-06@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-06\n会
  议结束日期: 2027-09-15\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-10-07 02:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20271015T123000Z
 DTEND:20271015T130000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-09@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年九月\n
  数据所属期: 2027-09\n本地时间（Asia/Shanghai）: 2027-10-15 20:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
@@ -2627,13 +2642,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271028
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-07@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  10-26 至 2027-10-27\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -2641,14 +2656,14 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20271027T180000Z
 DTEND:20271027T190000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-07@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-07\n会议结束日期: 2027-10-27\n本地时间（Asia/Shanghai）: 202
  7-10-28 02:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2673,7 +2688,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20271101T140000Z
 DTEND:20271101T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-11@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2681,7 +2696,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-11-01 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2689,7 +2704,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20271103T140000Z
 DTEND:20271103T143000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-11@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2697,7 +2712,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-11-03 22:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2705,13 +2720,13 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 议息会议
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271118
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC-MEETING-2027-08@finance-calendar
 CATEGORIES:MACRO,FOMC_MEETING
 DESCRIPTION:事件: 联邦公开市场委员会会议\n会议日期: 2027-
  11-16 至 2027-11-17\n来源: 美国联邦储备委员会\n来源链接: h
  ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更
- 新: 2026-12-14T03:38:47+00:00
+ 新: 2026-12-17T04:57:14+00:00
 TRANSP:TRANSPARENT
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
@@ -2719,41 +2734,41 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20271116T133000Z
 DTEND:20271116T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-10@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年十月\n
  数据所属期: 2027-10\n本地时间（Asia/Shanghai）: 2027-11-16 21:3
  0 CST\n来源: 美国人口普查局\n来源链接: https://www.census.gov
- /retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:00
+ /retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 利率决议
 DTSTART:20271117T190000Z
 DTEND:20271117T200000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_DECISION-2027-08@finance-calendar
 CATEGORIES:MACRO,FOMC_DECISION
 DESCRIPTION:发布项目: FOMC 声明及利率决议\n数据所属期: 202
  7-08\n会议结束日期: 2027-11-17\n本地时间（Asia/Shanghai）: 202
  7-11-18 03:00 CST\n来源: 美国联邦储备委员会\n来源链接: http
  s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n最后更新:
-  2026-12-14T03:38:47+00:00
+  2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20271117T190000Z
 DTEND:20271117T193000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-07@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-07\n会
  议结束日期: 2027-10-27\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-11-18 03:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2874,7 +2889,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20271201T150000Z
 DTEND:20271201T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2027-12@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
@@ -2882,7 +2897,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-12-01 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2890,7 +2905,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20271203T150000Z
 DTEND:20271203T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2027-12@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
@@ -2898,7 +2913,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
  地时间（Asia/Shanghai）: 2027-12-03 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2906,14 +2921,14 @@ BEGIN:VEVENT
 SUMMARY:🏦 FOMC 会议纪要
 DTSTART:20271208T190000Z
 DTEND:20271208T193000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-FOMC_MINUTES-2027-08@finance-calendar
 CATEGORIES:MACRO,FOMC_MINUTES
 DESCRIPTION:发布项目: FOMC 会议纪要\n数据所属期: 2027-08\n会
  议结束日期: 2027-11-17\n日期确定方式: 美联储会后三周发
  布规则\n本地时间（Asia/Shanghai）: 2027-12-09 03:00 CST\n来源: 
  美国联邦储备委员会\n来源链接: https://www.federalreserve.gov/
- monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-14T03:38:47+00:00
+ monetarypolicy/fomccalendars.htm\n最后更新: 2026-12-17T04:57:14+00:00
 URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2937,13 +2952,13 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 美国零售销售
 DTSTART:20271215T133000Z
 DTEND:20271215T140000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-RETAIL_SALES-2027-11@finance-calendar
 CATEGORIES:MACRO,RETAIL_SALES
 DESCRIPTION:发布项目: 月度零售贸易预估报告，2027年十一
  月\n数据所属期: 2027-11\n本地时间（Asia/Shanghai）: 2027-12-15
   21:30 CST\n来源: 美国人口普查局\n来源链接: https://www.censu
- s.gov/retail/release_schedule.html\n最后更新: 2026-12-14T03:38:47+00:0
+ s.gov/retail/release_schedule.html\n最后更新: 2026-12-17T04:57:14+00:0
  0
 URL:https://www.census.gov/retail/release_schedule.html
 END:VEVENT
@@ -3055,7 +3070,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 制造业 PMI
 DTSTART:20280103T150000Z
 DTEND:20280103T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_MANUFACTURING-2028-01@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2028-
@@ -3063,7 +3078,7 @@ DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2028-
  地时间（Asia/Shanghai）: 2028-01-03 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -3071,7 +3086,7 @@ BEGIN:VEVENT
 SUMMARY:🇺🇸 ISM 服务业 PMI
 DTSTART:20280105T150000Z
 DTEND:20280105T153000Z
-DTSTAMP:20261214T033847Z
+DTSTAMP:20261217T045714Z
 UID:macro-US-ISM_SERVICES-2028-01@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2028-
@@ -3079,7 +3094,7 @@ DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2028-
  地时间（Asia/Shanghai）: 2028-01-05 23:00 CST\n来源: 美国供应
  管理协会（ISM）\n来源链接: https://www.ismworld.org/supply-manag
  ement-news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12
- -14T03:38:47+00:00
+ -17T04:57:14+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
