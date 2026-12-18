@@ -187,15 +187,15 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "42.25",
-        "Earnings Date": "2026-12-17",
+        "EPS Estimate": "43.5",
+        "Earnings Date": "2027-03-24",
         "Earnings Time": "TAS",
-        "Fiscal Quarter": "2026Q4",
+        "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.738e+10",
+        "Revenue Estimate": "6.806e+10",
         "Ticker": "MU"
       },
-      "end": "2026-12-18",
+      "end": "2027-03-25",
       "kind": "earnings",
       "metadata": {
         "company": "Micron Technology, Inc.",
@@ -204,9 +204,9 @@
       "scope": "earnings:MU",
       "source": "Yahoo Finance via yfinance",
       "source_url": "https://finance.yahoo.com/quote/MU/",
-      "start": "2026-12-17",
+      "start": "2027-03-24",
       "summary": "📊 MU · Micron Technology, Inc. 财报 [TAS]",
-      "uid": "earnings-MU-2026Q4@finance-calendar"
+      "uid": "earnings-MU-2027Q1@finance-calendar"
     },
     {
       "all_day": true,
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-18T04:20:07+00:00",
+  "updated_at": "2026-12-18T17:36:38+00:00",
   "version": 1
 }
