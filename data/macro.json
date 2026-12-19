@@ -391,25 +391,6 @@
       "all_day": false,
       "category": "macro",
       "description": {
-        "Meeting End Date": "2026-10-28",
-        "Reference Period": "2026-07",
-        "Release": "FOMC Minutes",
-        "Schedule Method": "Official release date"
-      },
-      "end": "2026-11-18T14:30:00-05:00",
-      "kind": "fomc_minutes",
-      "metadata": {},
-      "scope": "macro:fed",
-      "source": "Federal Reserve Board",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "start": "2026-11-18T14:00:00-05:00",
-      "summary": "🏦 FOMC 会议纪要",
-      "uid": "macro-US-FOMC_MINUTES-2026-07@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
         "Meeting End Date": "2026-12-09",
         "Reference Period": "2026-08",
         "Release": "FOMC Minutes",
@@ -1792,6 +1773,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-18T04:20:07+00:00",
+  "updated_at": "2026-12-19T04:15:42+00:00",
   "version": 1
 }

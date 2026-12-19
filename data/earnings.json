@@ -187,12 +187,12 @@
       "category": "earnings",
       "description": {
         "Company": "Micron Technology, Inc.",
-        "EPS Estimate": "43.5",
+        "EPS Estimate": "43.59",
         "Earnings Date": "2027-03-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "6.806e+10",
+        "Revenue Estimate": "6.855e+10",
         "Ticker": "MU"
       },
       "end": "2027-03-25",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-18T17:36:38+00:00",
+  "updated_at": "2026-12-19T04:15:42+00:00",
   "version": 1
 }
