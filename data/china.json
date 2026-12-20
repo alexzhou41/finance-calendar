@@ -5,24 +5,6 @@
       "category": "china",
       "description": {
         "Event": "1 年期与 5 年期以上 LPR 报价（全国银行间同业拆借中心）",
-        "Reference Period": "2026-11",
-        "Schedule Method": "每月 20 日 09:00 前报价，当日公布；遇休市顺延至下一交易日"
-      },
-      "end": "2026-11-20T09:30:00+08:00",
-      "kind": "lpr",
-      "metadata": {},
-      "scope": "china:rules",
-      "source": "中国人民银行（PBC）公开规则与官网例会日程",
-      "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
-      "start": "2026-11-20T09:00:00+08:00",
-      "summary": "🏦 LPR 报价公布",
-      "uid": "china-CN-LPR-2026-11@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "china",
-      "description": {
-        "Event": "1 年期与 5 年期以上 LPR 报价（全国银行间同业拆借中心）",
         "Reference Period": "2026-12",
         "Schedule Method": "每月 20 日 09:00 前报价，当日公布；遇休市顺延至下一交易日"
       },
@@ -526,19 +508,19 @@
       "all_day": false,
       "category": "china",
       "description": {
-        "Event": "2026 年第 3 季度货币政策执行报告",
-        "Reference Period": "2026-Q3",
-        "Schedule Method": "历史上在上季结束后的第 2 个月发布，20 日前后；遇休市顺延"
+        "Event": "1 年期中期借贷便利（MLF）操作公告",
+        "Reference Period": "2028-01",
+        "Schedule Method": "每月 25 日左右操作；遇休市顺延至下一交易日"
       },
-      "end": "2026-11-20T16:30:00+08:00",
-      "kind": "mpr",
+      "end": "2028-01-25T09:50:00+08:00",
+      "kind": "mlf",
       "metadata": {},
       "scope": "china:rules",
       "source": "中国人民银行（PBC）公开规则与官网例会日程",
       "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
-      "start": "2026-11-20T16:00:00+08:00",
-      "summary": "🏦 货币政策执行报告（MPR）发布",
-      "uid": "china-CN-MPR-2026Q3@finance-calendar"
+      "start": "2028-01-25T09:20:00+08:00",
+      "summary": "🏦 MLF 操作公告",
+      "uid": "china-CN-MLF-2028-01@finance-calendar"
     },
     {
       "all_day": false,
@@ -1243,6 +1225,6 @@
       "uid": "china-CN-STATISTICS-2028-01@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-15T18:44:41+00:00",
+  "updated_at": "2026-12-20T17:07:23+00:00",
   "version": 1
 }
