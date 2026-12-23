@@ -959,24 +959,6 @@
       "category": "china",
       "description": {
         "Event": "中国人民银行与国家统计局联合发布月度金融数据",
-        "Reference Period": "2026-11",
-        "Schedule Method": "按该月历史发布日中位数（第 22 日）推算；遇休市顺延"
-      },
-      "end": "2026-11-23T17:00:00+08:00",
-      "kind": "statistics",
-      "metadata": {},
-      "scope": "china:rules",
-      "source": "中国人民银行（PBC）公开规则与官网例会日程",
-      "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/3870933/3870936/index.html",
-      "start": "2026-11-23T16:30:00+08:00",
-      "summary": "🏦 金融统计数据新闻发布会",
-      "uid": "china-CN-STATISTICS-2026-11@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "china",
-      "description": {
-        "Event": "中国人民银行与国家统计局联合发布月度金融数据",
         "Reference Period": "2026-12",
         "Schedule Method": "按该月历史发布日中位数（第 10 日）推算；遇休市顺延"
       },
@@ -1225,6 +1207,6 @@
       "uid": "china-CN-STATISTICS-2028-01@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-20T17:07:23+00:00",
+  "updated_at": "2026-12-23T18:54:32+00:00",
   "version": 1
 }
