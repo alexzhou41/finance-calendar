@@ -213,7 +213,7 @@
       "category": "earnings",
       "description": {
         "Company": "NVIDIA Corporation",
-        "EPS Estimate": "2.867",
+        "EPS Estimate": "2.872",
         "Earnings Date": "2027-02-24",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-24T05:12:49+00:00",
+  "updated_at": "2026-12-25T04:57:19+00:00",
   "version": 1
 }
