@@ -58,24 +58,6 @@
       "all_day": true,
       "category": "market",
       "description": {
-        "Holiday": "Thanksgiving",
-        "Market": "NYSE equities",
-        "Status": "Full Market Holiday"
-      },
-      "end": "2026-11-27",
-      "kind": "holiday",
-      "metadata": {},
-      "scope": "market:nyse",
-      "source": "NYSE schedule via pandas-market-calendars",
-      "source_url": "https://www.nyse.com/markets/hours-calendars",
-      "start": "2026-11-26",
-      "summary": "🏛️ 美股休市 · 感恩节 / Thanksgiving",
-      "uid": "market-US-HOLIDAY-2026-11-26@finance-calendar"
-    },
-    {
-      "all_day": true,
-      "category": "market",
-      "description": {
         "Holiday": "Christmas",
         "Market": "NYSE equities",
         "Status": "Full Market Holiday"
@@ -374,6 +356,6 @@
       "uid": "market-US-QUADRUPLE-WITCHING-2027-12@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-13T12:03:20+00:00",
+  "updated_at": "2026-12-27T17:57:01+00:00",
   "version": 1
 }
