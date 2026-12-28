@@ -5,24 +5,6 @@
       "category": "market",
       "description": {
         "Market": "NYSE equities",
-        "Official Close": "2026-11-27 13:00 EST",
-        "Status": "Early Close"
-      },
-      "end": "2026-11-27T13:00:00-05:00",
-      "kind": "early_close",
-      "metadata": {},
-      "scope": "market:nyse",
-      "source": "NYSE schedule via pandas-market-calendars",
-      "source_url": "https://www.nyse.com/markets/hours-calendars",
-      "start": "2026-11-27T12:30:00-05:00",
-      "summary": "⏰ 美股提前收市 · 13:00 ET",
-      "uid": "market-US-EARLY-CLOSE-2026-11-27@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "market",
-      "description": {
-        "Market": "NYSE equities",
         "Official Close": "2026-12-24 13:00 EST",
         "Status": "Early Close"
       },
@@ -356,6 +338,6 @@
       "uid": "market-US-QUADRUPLE-WITCHING-2027-12@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-27T17:57:01+00:00",
+  "updated_at": "2026-12-28T05:08:33+00:00",
   "version": 1
 }
