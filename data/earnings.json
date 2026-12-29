@@ -161,12 +161,12 @@
       "category": "earnings",
       "description": {
         "Company": "Microsoft Corporation",
-        "EPS Estimate": "4.851",
+        "EPS Estimate": "4.848",
         "Earnings Date": "2027-01-27",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "9.667e+10",
+        "Revenue Estimate": "9.664e+10",
         "Ticker": "MSFT"
       },
       "end": "2027-01-28",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-25T04:57:19+00:00",
+  "updated_at": "2026-12-29T06:15:30+00:00",
   "version": 1
 }
