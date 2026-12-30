@@ -394,7 +394,7 @@
         "Meeting End Date": "2026-12-09",
         "Reference Period": "2026-08",
         "Release": "FOMC Minutes",
-        "Schedule Method": "Federal Reserve three-week publication policy"
+        "Schedule Method": "Official release date"
       },
       "end": "2026-12-30T14:30:00-05:00",
       "kind": "fomc_minutes",
@@ -1790,6 +1790,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-30T05:21:41+00:00",
+  "updated_at": "2026-12-30T19:19:52+00:00",
   "version": 1
 }
