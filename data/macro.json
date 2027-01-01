@@ -23,18 +23,18 @@
       "category": "macro",
       "description": {
         "Indicator": "Core PCE Price Index",
-        "Reference Period": "2026-11",
-        "Release": "Personal Income and Outlays, November 2026"
+        "Reference Period": "2027-11",
+        "Release": "Personal Income and Outlays, November 2027"
       },
-      "end": "2026-12-23T09:00:00-05:00",
+      "end": "2026-12-22T09:00:00-05:00",
       "kind": "core_pce",
       "metadata": {},
       "scope": "macro:bea",
       "source": "U.S. Bureau of Economic Analysis (BEA)",
       "source_url": "https://www.bea.gov/news/schedule",
-      "start": "2026-12-23T08:30:00-05:00",
+      "start": "2026-12-22T08:30:00-05:00",
       "summary": "🇺🇸 美国核心 PCE",
-      "uid": "macro-US-CORE_PCE-2026-11@finance-calendar"
+      "uid": "macro-US-CORE_PCE-2027-11@finance-calendar"
     },
     {
       "all_day": false,
@@ -563,36 +563,18 @@
       "category": "macro",
       "description": {
         "Estimate Stage": "Third Estimate",
-        "Reference Period": "2026-Q3-third-estimate",
-        "Release": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026"
+        "Reference Period": "2027-Q3-third-estimate",
+        "Release": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2027"
       },
-      "end": "2026-12-23T09:00:00-05:00",
+      "end": "2026-12-22T09:00:00-05:00",
       "kind": "gdp",
       "metadata": {},
       "scope": "macro:bea",
       "source": "U.S. Bureau of Economic Analysis (BEA)",
       "source_url": "https://www.bea.gov/news/schedule",
-      "start": "2026-12-23T08:30:00-05:00",
+      "start": "2026-12-22T08:30:00-05:00",
       "summary": "🇺🇸 美国 GDP · Third Estimate",
-      "uid": "macro-US-GDP-2026-Q3-third-estimate@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
-        "Reference Period": "2026-12",
-        "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
-      },
-      "end": "2026-12-01T10:30:00-05:00",
-      "kind": "ism_manufacturing",
-      "metadata": {},
-      "scope": "macro:ism",
-      "source": "Institute for Supply Management (ISM)",
-      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
-      "start": "2026-12-01T10:00:00-05:00",
-      "summary": "🇺🇸 ISM 制造业 PMI",
-      "uid": "macro-US-ISM_MANUFACTURING-2026-12@finance-calendar"
+      "uid": "macro-US-GDP-2027-Q3-third-estimate@finance-calendar"
     },
     {
       "all_day": false,
@@ -1538,18 +1520,18 @@
       "category": "macro",
       "description": {
         "Indicator": "PCE Price Index",
-        "Reference Period": "2026-11",
-        "Release": "Personal Income and Outlays, November 2026"
+        "Reference Period": "2027-11",
+        "Release": "Personal Income and Outlays, November 2027"
       },
-      "end": "2026-12-23T09:00:00-05:00",
+      "end": "2026-12-22T09:00:00-05:00",
       "kind": "pce",
       "metadata": {},
       "scope": "macro:bea",
       "source": "U.S. Bureau of Economic Analysis (BEA)",
       "source_url": "https://www.bea.gov/news/schedule",
-      "start": "2026-12-23T08:30:00-05:00",
+      "start": "2026-12-22T08:30:00-05:00",
       "summary": "🇺🇸 美国 PCE",
-      "uid": "macro-US-PCE-2026-11@finance-calendar"
+      "uid": "macro-US-PCE-2027-11@finance-calendar"
     },
     {
       "all_day": false,
@@ -1809,6 +1791,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2026-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-31T05:23:41+00:00",
+  "updated_at": "2027-01-01T05:44:48+00:00",
   "version": 1
 }
