@@ -239,12 +239,12 @@
       "category": "earnings",
       "description": {
         "Company": "Taiwan Semiconductor Manufactur",
-        "EPS Estimate": "5.164",
+        "EPS Estimate": "5.168",
         "Earnings Date": "2027-01-14",
         "Earnings Time": "TAS",
         "Fiscal Quarter": "2027Q1",
         "Fiscal Quarter Source": "calendar-quarter fallback; Yahoo does not expose a fiscal period here",
-        "Revenue Estimate": "1.712e+12",
+        "Revenue Estimate": "1.71e+12",
         "Ticker": "TSM"
       },
       "end": "2027-01-15",
@@ -261,6 +261,6 @@
       "uid": "earnings-TSM-2027Q1@finance-calendar"
     }
   ],
-  "updated_at": "2027-01-01T05:44:48+00:00",
+  "updated_at": "2027-01-01T19:42:15+00:00",
   "version": 1
 }
